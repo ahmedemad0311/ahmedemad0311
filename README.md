@@ -12,12 +12,11 @@
 
 | Project | What it is | Live |
 | --- | --- | --- |
-| **Mimo World** | A 3D gallery you walk through with WASD. Every door is a project, five floors, with on-screen controls for mobile. | [open](https://ahmedemad0311.github.io/Mimo-World/) |
+| **Mimo World** | A 3D gallery you walk through with WASD. Every door is a project, thirteen floors, with on-screen controls for mobile. | [open](https://ahmedemad0311.github.io/Mimo-World/) |
 | **Mimo Space** | A desktop-style site: boot screen, login, windows, ten in-app tools and instant search. | [open](https://ahmedemad0311.github.io/Mimo-Assets/Mimo-Space/) |
 | **Mimo Offline** | An offline library. Saves files, images, links and notes in the browser so they open with no connection. | [open](https://ahmedemad0311.github.io/Mimo-Assets/Mimo-Offline/) |
 | **Mimo Music** | A synth and a 16-step beat maker on the Web Audio API. Tracks are generated in the browser, no audio files, export to WAV. | [open](https://ahmedemad0311.github.io/Mimo-Music/) |
 | **Mimo Shop** | A full store flow: filters, cart, discount code, order confirmation. | [open](https://ahmedemad0311.github.io/Mimo-Shop/) |
-| **Al-Israa Dental Clinic** | A single-page site for a dental clinic in Obour: services, doctors, opening hours, directions. | [open](https://ahmedemad0311.github.io/israa-demo/) |
 
 The other 300+ are on the [portfolio](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), filterable by category and searchable by name.
 
