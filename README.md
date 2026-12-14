@@ -2,7 +2,7 @@
 
 **Front-end developer, Obour, Egypt.** I build web apps end to end: the idea, the design, the code, and the deploy. Plain HTML, CSS and JavaScript on GitHub Pages. No frameworks, no build step.
 
-**320 live projects** across five categories: games, tools, apps, creative, experiments.
+**330 live projects** across five categories: games, tools, apps, creative, experiments.
 
 [Portfolio](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/) · [CV](https://ahmedemad0311.github.io/Mimo-Intro/) · [LinkedIn](https://www.linkedin.com/in/ahmed-qunana) · [ahmedemadknana@gmail.com](mailto:ahmedemadknana@gmail.com)
 
