@@ -2,7 +2,7 @@
 
 **Front-end developer, Obour, Egypt.** I build web apps end to end: the idea, the design, the code, and the deploy. Plain HTML, CSS and JavaScript on GitHub Pages. No frameworks, no build step.
 
-**500 live projects** across five categories: games, tools, apps, creative, experiments.
+**1000 live projects** across five categories: games, tools, apps, creative, experiments.
 
 [Portfolio](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/) · [CV](https://ahmedemad0311.github.io/Mimo-Intro/) · [LinkedIn](https://www.linkedin.com/in/ahmed-qunana) · [ahmedemadknana@gmail.com](mailto:ahmedemadknana@gmail.com)
 
@@ -18,7 +18,7 @@
 | **Mimo Music** | A synth and a 16-step beat maker on the Web Audio API. Tracks are generated in the browser, no audio files, export to WAV. | [open](https://ahmedemad0311.github.io/Mimo-Music/) |
 | **Mimo Shop** | A full store flow: filters, cart, discount code, order confirmation. | [open](https://ahmedemad0311.github.io/Mimo-Shop/) |
 
-The other 300+ are on the [portfolio](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), filterable by category and searchable by name.
+The other 995 are on the [portfolio](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), filterable by category and searchable by name.
 
 ## Stack
 
